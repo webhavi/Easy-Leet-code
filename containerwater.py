@@ -13,4 +13,4 @@ class Solution:
                 left = left + 1
             else:
                 right = right - 1
-        return result
+        return result 
