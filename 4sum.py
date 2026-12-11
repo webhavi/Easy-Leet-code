@@ -4,7 +4,7 @@ class Solution:
         n = len(nums) 
          ans = []
 
-        for i in range(n - 3):
+        for i in  range(n - 3):
 
             # Skip duplicate first no.
             if i > 0 and nums[i] == nums[i - 1]:
