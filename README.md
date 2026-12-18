@@ -5,7 +5,7 @@ This repository contains solutions to Data Structures and Algorithms problems.
 ## Topics Covered
 
 * Arrays
-* Linked List
+* Linked List 
 * Stack & Queue
 * Trees
 * Graphs
