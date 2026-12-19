@@ -3,7 +3,7 @@
         candidate = None 
         count = 0
 
-        for num in nums:
+        for num in nums: 
           if count == 0:
                candidate = num
           
